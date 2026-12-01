@@ -1,0 +1,18 @@
+{
+  "name_regex": "^第\\d{2}讲_.+\\.(docx|pdf)$",
+  "extensions": [".docx", ".pdf"],
+  "min_pages": 2,
+  "max_pages": 30,
+  "allowed_fonts": [
+    "微软雅黑", "Microsoft YaHei", "等线", "DengXian",
+    "宋体", "SimSun", "黑体", "SimHei", "楷体", "KaiTi", "仿宋", "FangSong",
+    "思源黑体", "Source Han Sans SC", "Source Han Sans", "Noto Sans CJK SC",
+    "苹方", "PingFang SC",
+    "Arial", "Calibri", "Times New Roman", "Tahoma", "Verdana"
+  ],
+  "max_size_mb": 50,
+  "require_fonts_embedded": true,
+  "min_words": 200,
+  "allowed_text_encodings": ["utf-8", "utf-8-sig"],
+  "flag_protected": true
+}

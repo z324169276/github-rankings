@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "github-trending": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "github-trending-mcp-server@1.0.0"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      },
+      "runtime": {
+        "type": "node",
+        "version": ">=18.0.0"
+      },
+      "npmRegistry": "https://registry.npmmirror.com",
+      "timeout": 30000
+    }
+  }
+}

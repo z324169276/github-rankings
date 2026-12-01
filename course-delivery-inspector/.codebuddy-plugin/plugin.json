@@ -1,0 +1,41 @@
+{
+  "name": "course-delivery-inspector",
+  "version": "1.0.0",
+  "description": "Reviews course delivery assets (video, slides, audio/subtitles, handouts, cover images) against delivery specs, flags unqualified items and returns prioritized fix advice.",
+  "author": {
+    "name": "一商校",
+    "email": "193900666@qq.com"
+  },
+  "agents": ["./agents/course-delivery-inspector.md"],
+  "expertType": "agent",
+  "agentName": "course-delivery-inspector",
+  "displayName": {
+    "en": "Course Delivery Inspector",
+    "zh": "课程交付质检官"
+  },
+  "profession": {
+    "en": "Course Delivery Quality Inspector",
+    "zh": "课程交付质检专家"
+  },
+  "displayDescription": {
+    "en": "Checks course video, slides, audio/subtitles, handouts and cover images against delivery specs one by one, points out unqualified items and gives actionable fix advice.",
+    "zh": "按交付规范逐项核对课程视频、课件、音字幕、讲义与封面配图，指出不合格项并给出可执行的整改建议。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "15-Education",
+  "defaultInitPrompt": {
+    "en": "Check my course folder against the delivery spec",
+    "zh": "帮我按交付规范检查课程文件夹"
+  },
+  "plugin": "course-delivery-inspector",
+  "tags": [
+    { "en": "Course QA", "zh": "课程质检" },
+    { "en": "Delivery Spec", "zh": "交付规范" },
+    { "en": "Fix Checklist", "zh": "整改清单" }
+  ],
+  "quickPrompts": [
+    { "en": "Check my course folder against the delivery spec", "zh": "帮我按交付规范检查课程文件夹" },
+    { "en": "Why is my cover image rejected?", "zh": "我的封面为什么被打回" },
+    { "en": "Give me a delivery checklist for video and slides", "zh": "给我一份视频和课件的交付检查清单" }
+  ]
+}

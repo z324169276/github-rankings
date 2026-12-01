@@ -1,0 +1,559 @@
+{
+  "checked_dir": "E:\\GitHub榜单项目\\.tmp-av-fixtures",
+  "checked_at": "2026-11-23 19:40:21",
+  "probe_source": "builtin",
+  "spec": {
+    "name_regex": "^第\\d{2}讲_.+$",
+    "audio_extensions": [
+      ".wav",
+      ".mp3",
+      ".flac"
+    ],
+    "subtitle_extensions": [
+      ".srt"
+    ],
+    "allowed_audio_codecs": [],
+    "min_sample_rate": 44100,
+    "allowed_channels": [
+      1,
+      2
+    ],
+    "max_audio_size_mb": 50,
+    "min_duration_sec": null,
+    "max_duration_sec": null,
+    "require_subtitle": true,
+    "allowed_subtitle_encodings": [
+      "utf-8",
+      "utf-8-sig"
+    ],
+    "max_line_chars": 40,
+    "max_cps": 25,
+    "subtitle_end_tolerance_sec": 2.0
+  },
+  "summary": {
+    "total": 15,
+    "audio": 8,
+    "subtitle": 7,
+    "pass": 8,
+    "fix_needed": 6,
+    "blocked": 1,
+    "missing_subtitle": 2,
+    "orphan_subtitle": 1
+  },
+  "verdict": "不通过",
+  "pairing": {
+    "missing_subtitle": [
+      "第05讲_口语训练.wav",
+      "第06讲_损坏素材.wav"
+    ],
+    "orphan_subtitle": [
+      "第07讲_文章朗读.srt"
+    ]
+  },
+  "files": [
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第01讲_课程导论.srt",
+      "relative_path": "第01讲_课程导论.srt",
+      "name": "第01讲_课程导论.srt",
+      "kind": "subtitle",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第01讲_课程导论.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "utf-8",
+        "cue_count": 2,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 2.0,
+        "max_line_chars": 7,
+        "max_cps": 7.0,
+        "overlaps": 0,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 100,
+        "parse_error": null
+      },
+      "issues": []
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第01讲_课程导论.wav",
+      "relative_path": "第01讲_课程导论.wav",
+      "name": "第01讲_课程导论.wav",
+      "kind": "audio",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第01讲_课程导论.wav",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "wav",
+        "codec": "pcm_s16le",
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 16,
+        "bitrate_kbps": 1536.2,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": 2.0,
+        "size_bytes": 384044,
+        "parse_error": null
+      },
+      "issues": []
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第02讲_语音输入.srt",
+      "relative_path": "第02讲_语音输入.srt",
+      "name": "第02讲_语音输入.srt",
+      "kind": "subtitle",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第02讲_语音输入.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "utf-8",
+        "cue_count": 1,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 1.5,
+        "max_line_chars": 8,
+        "max_cps": 5.3,
+        "overlaps": 0,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 57,
+        "parse_error": null
+      },
+      "issues": []
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第02讲_语音输入.wav",
+      "relative_path": "第02讲_语音输入.wav",
+      "name": "第02讲_语音输入.wav",
+      "kind": "audio",
+      "status": "fix_needed",
+      "status_label": "修复后可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第02讲_语音输入.wav",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "wav",
+        "codec": "pcm_s16le",
+        "channels": 2,
+        "sample_rate": 16000,
+        "bits_per_sample": 16,
+        "bitrate_kbps": 512.2,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": 2.0,
+        "size_bytes": 128044,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "sample_rate_too_low",
+          "severity": "fixable",
+          "title": "采样率低于要求（听感会有细节损失）",
+          "evidence": "实际：16000 Hz；要求：不低于 44100 Hz",
+          "action": "重采样到要求的采样率再交付。",
+          "command": "ffmpeg -i \"第02讲_语音输入.wav\" -ar 44100 \"输出/第02讲_语音输入.wav\"",
+          "needs_ffmpeg": true
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第03讲_发音示范.mp3",
+      "relative_path": "第03讲_发音示范.mp3",
+      "name": "第03讲_发音示范.mp3",
+      "kind": "audio",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第03讲_发音示范.mp3",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "mp3",
+        "codec": "mp3",
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": null,
+        "bitrate_kbps": 0.4,
+        "vbr": true,
+        "duration_estimated": false,
+        "duration_sec": 10.449,
+        "size_bytes": 560,
+        "parse_error": null
+      },
+      "issues": []
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第03讲_发音示范.srt",
+      "relative_path": "第03讲_发音示范.srt",
+      "name": "第03讲_发音示范.srt",
+      "kind": "subtitle",
+      "status": "fix_needed",
+      "status_label": "修复后可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第03讲_发音示范.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "gbk",
+        "cue_count": 2,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 2.0,
+        "max_line_chars": 4,
+        "max_cps": 4.0,
+        "overlaps": 0,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 83,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "subtitle_encoding_not_utf8",
+          "severity": "fixable",
+          "title": "字幕不是 UTF-8 编码（部分播放器会乱码）",
+          "evidence": "实际：gbk；要求：utf-8/utf-8-sig",
+          "action": "转存为 UTF-8（带 BOM 或不带均可）后交付，内容不变。",
+          "command": "python -c \"import io;p=r'第03讲_发音示范.srt';d=open(p,'rb').read();t=d.decode('gb18030',errors='replace');open(p+r'.utf8.srt','w',encoding='utf-8').write(t)\"",
+          "needs_ffmpeg": true
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第04讲_听力练习.flac",
+      "relative_path": "第04讲_听力练习.flac",
+      "name": "第04讲_听力练习.flac",
+      "kind": "audio",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第04讲_听力练习.flac",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "flac",
+        "codec": "flac",
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "bitrate_kbps": 0.0,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": 10.0,
+        "size_bytes": 42,
+        "parse_error": null
+      },
+      "issues": []
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第04讲_听力练习.srt",
+      "relative_path": "第04讲_听力练习.srt",
+      "name": "第04讲_听力练习.srt",
+      "kind": "subtitle",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第04讲_听力练习.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "utf-8",
+        "cue_count": 2,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 4.0,
+        "max_line_chars": 7,
+        "max_cps": 3.5,
+        "overlaps": 0,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 109,
+        "parse_error": null
+      },
+      "issues": []
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第05讲_口语训练.wav",
+      "relative_path": "第05讲_口语训练.wav",
+      "name": "第05讲_口语训练.wav",
+      "kind": "audio",
+      "status": "fix_needed",
+      "status_label": "修复后可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第05讲_口语训练.wav",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "wav",
+        "codec": "pcm_s16le",
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 16,
+        "bitrate_kbps": 1536.2,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": 2.0,
+        "size_bytes": 384044,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "missing_subtitle",
+          "severity": "fixable",
+          "title": "这一讲没有对应的字幕文件",
+          "evidence": "同目录下没有 第05讲_口语训练.srt 之类的字幕",
+          "action": "补上这一讲的字幕；若本讲确实不需要字幕，请在验收要求里关掉字幕检查。",
+          "command": null,
+          "needs_ffmpeg": false
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第5讲_复习.srt",
+      "relative_path": "第5讲_复习.srt",
+      "name": "第5讲_复习.srt",
+      "kind": "subtitle",
+      "status": "fix_needed",
+      "status_label": "修复后可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第5讲_复习.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "utf-8",
+        "cue_count": 1,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 1.0,
+        "max_line_chars": 5,
+        "max_cps": 5.0,
+        "overlaps": 0,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 48,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第5讲_复习.srt；规范：^第\\d{2}讲_.+$",
+          "action": "按规范重命名文件（只改文件名，不重新编码）。",
+          "command": null,
+          "needs_ffmpeg": false
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第5讲_复习.wav",
+      "relative_path": "第5讲_复习.wav",
+      "name": "第5讲_复习.wav",
+      "kind": "audio",
+      "status": "fix_needed",
+      "status_label": "修复后可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第5讲_复习.wav",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "wav",
+        "codec": "pcm_s16le",
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 16,
+        "bitrate_kbps": 1536.2,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": 2.0,
+        "size_bytes": 384044,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第5讲_复习.wav；规范：^第\\d{2}讲_.+$",
+          "action": "按规范重命名文件（只改文件名，不重新编码）。",
+          "command": null,
+          "needs_ffmpeg": false
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第06讲_损坏素材.wav",
+      "relative_path": "第06讲_损坏素材.wav",
+      "name": "第06讲_损坏素材.wav",
+      "kind": "audio",
+      "status": "blocked",
+      "status_label": "需补源文件",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第06讲_损坏素材.wav",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "wav",
+        "codec": null,
+        "channels": null,
+        "sample_rate": null,
+        "bits_per_sample": null,
+        "bitrate_kbps": null,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": null,
+        "size_bytes": 440,
+        "parse_error": "不是标准 WAV（缺少 RIFF/WAVE 标识）"
+      },
+      "issues": [
+        {
+          "code": "unreadable",
+          "severity": "blocker",
+          "title": "无法解析音频信息",
+          "evidence": "不是标准 WAV（缺少 RIFF/WAVE 标识）",
+          "action": "确认文件是否能正常播放；若损坏请回到录制/导出源重新生成。",
+          "command": null,
+          "needs_ffmpeg": false
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第07讲_文章朗读.srt",
+      "relative_path": "第07讲_文章朗读.srt",
+      "name": "第07讲_文章朗读.srt",
+      "kind": "subtitle",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第07讲_文章朗读.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "utf-8",
+        "cue_count": 1,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 1.0,
+        "max_line_chars": 6,
+        "max_cps": 6.0,
+        "overlaps": 0,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 51,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "orphan_subtitle",
+          "severity": "warn",
+          "title": "字幕没有找到同名的音频",
+          "evidence": "同目录下没有与 第07讲_文章朗读 同名的音频文件",
+          "action": "确认字幕对应的是哪一讲；若课程本身就是视频课，可忽略此项。",
+          "command": null,
+          "needs_ffmpeg": false
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第08讲_语速测试.srt",
+      "relative_path": "第08讲_语速测试.srt",
+      "name": "第08讲_语速测试.srt",
+      "kind": "subtitle",
+      "status": "fix_needed",
+      "status_label": "修复后可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第08讲_语速测试.srt",
+        "kind": "subtitle",
+        "format": "srt",
+        "encoding": "utf-8",
+        "cue_count": 3,
+        "first_cue_sec": 0.0,
+        "last_cue_sec": 8.0,
+        "max_line_chars": 46,
+        "max_cps": 46.0,
+        "overlaps": 1,
+        "out_of_order": 0,
+        "unordered": 0,
+        "overlong_cues": 0,
+        "empty_cues": 0,
+        "bad_timecodes": 0,
+        "size_bytes": 278,
+        "parse_error": null
+      },
+      "issues": [
+        {
+          "code": "subtitle_overlap",
+          "severity": "fixable",
+          "title": "字幕条目时间重叠",
+          "evidence": "共 1 处重叠（前一条还没结束，后一条已经开始）",
+          "action": "把重叠的时间点顺序调整开，避免同屏出现两句。",
+          "command": null,
+          "needs_ffmpeg": false
+        },
+        {
+          "code": "subtitle_line_too_long",
+          "severity": "fixable",
+          "title": "单行字幕过长",
+          "evidence": "最长一行 46 字；上限 40 字",
+          "action": "断成两行或缩短文案，避免遮挡画面。",
+          "command": null,
+          "needs_ffmpeg": false
+        },
+        {
+          "code": "subtitle_reading_speed",
+          "severity": "warn",
+          "title": "字幕阅读速度偏快",
+          "evidence": "最快 46.0 字/秒；上限 25 字/秒",
+          "action": "延长停留时间或精简文案，观众才看得清。",
+          "command": null,
+          "needs_ffmpeg": false
+        },
+        {
+          "code": "subtitle_out_of_range",
+          "severity": "fixable",
+          "title": "字幕结尾超出音频时长",
+          "evidence": "字幕最晚到 0:08，音频只有 0:02（容差 2.0s）",
+          "action": "核对是否音频被截断或字幕时间轴整体偏后，修正后重新导出。",
+          "command": null,
+          "needs_ffmpeg": false
+        }
+      ]
+    },
+    {
+      "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第08讲_语速测试.wav",
+      "relative_path": "第08讲_语速测试.wav",
+      "name": "第08讲_语速测试.wav",
+      "kind": "audio",
+      "status": "pass",
+      "status_label": "可交付",
+      "meta": {
+        "file": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\第08讲_语速测试.wav",
+        "kind": "audio",
+        "probe_source": "builtin",
+        "container": "wav",
+        "codec": "pcm_s16le",
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 16,
+        "bitrate_kbps": 1536.2,
+        "vbr": null,
+        "duration_estimated": false,
+        "duration_sec": 2.0,
+        "size_bytes": 384044,
+        "parse_error": null
+      },
+      "issues": []
+    }
+  ],
+  "out_dir": "E:\\GitHub榜单项目\\.tmp-av-fixtures\\_报告"
+}

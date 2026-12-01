@@ -1,0 +1,16 @@
+{
+  "title": "配置 GitHub Token",
+  "description": "选填。不填也能正常使用，但 GitHub API 额度很低（搜索接口 10 次/分钟）；填一个只读的 Personal Access Token 后提升到 30 次/分钟。Token 只保存在本机。",
+  "docUrl": "https://github.com/settings/tokens",
+  "docLabel": "如何创建 Token",
+  "fields": [
+    {
+      "key": "GITHUB_TOKEN",
+      "label": "GitHub Token",
+      "placeholder": "ghp_...（可留空）",
+      "type": "password",
+      "required": false,
+      "description": "只需要只读权限，不必勾选任何 scope。留空则按未认证额度运行。"
+    }
+  ]
+}

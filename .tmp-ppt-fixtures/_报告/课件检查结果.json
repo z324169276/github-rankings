@@ -1,0 +1,564 @@
+{
+  "folder": "E:\\GitHub榜单项目\\.tmp-ppt-fixtures",
+  "spec": {
+    "name_regex": "^第\\d{2}讲_.+\\.pptx$",
+    "extensions": [
+      ".pptx"
+    ],
+    "min_slides": 5,
+    "max_slides": 30,
+    "allowed_aspects": [
+      "16:9"
+    ],
+    "allowed_fonts": [
+      "微软雅黑",
+      "等线",
+      "Arial"
+    ],
+    "require_notes": false,
+    "min_image_width": 1280,
+    "max_size_mb": 1,
+    "flag_empty_slides": true
+  },
+  "generated_at": "2026-11-23 19:22:32",
+  "file_count": 8,
+  "verdict": "blocked",
+  "summary": {
+    "pass": 2,
+    "fix_needed": 2,
+    "blocked": 4
+  },
+  "items": [
+    {
+      "file": "第01讲_课程介绍.pptx",
+      "path": ".tmp-ppt-fixtures\\第01讲_课程介绍.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第01讲_课程介绍.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 16052,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 12,
+        "slide_count_declared": 12,
+        "aspect_ratio": "16:9",
+        "slide_size_emu": {
+          "cx": 12192000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "微软雅黑"
+        ],
+        "embedded_fonts": [],
+        "image_count": 1,
+        "images": [
+          {
+            "path": "ppt/media/image1.png",
+            "ext": ".png",
+            "size_bytes": 33,
+            "used_in_slides": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "width": 1920,
+            "height": 1080,
+            "kind": "image"
+          }
+        ],
+        "media_files": [
+          {
+            "path": "ppt/media/image1.png",
+            "ext": ".png",
+            "size_bytes": 33,
+            "used_in_slides": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "width": 1920,
+            "height": 1080,
+            "kind": "image"
+          }
+        ],
+        "audio_video_files": [],
+        "notes_count": 12,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": null,
+        "image_bytes": 33,
+        "audio_video_bytes": 0
+      },
+      "problems": [],
+      "status": "pass"
+    },
+    {
+      "file": "第02讲_环境搭建.pptx",
+      "path": ".tmp-ppt-fixtures\\第02讲_环境搭建.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第02讲_环境搭建.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 1692006,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 10,
+        "slide_count_declared": 10,
+        "aspect_ratio": "16:9",
+        "slide_size_emu": {
+          "cx": 12192000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "微软雅黑"
+        ],
+        "embedded_fonts": [],
+        "image_count": 1,
+        "images": [
+          {
+            "path": "ppt/media/image1.png",
+            "ext": ".png",
+            "size_bytes": 33,
+            "used_in_slides": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "width": 1920,
+            "height": 1080,
+            "kind": "image"
+          }
+        ],
+        "media_files": [
+          {
+            "path": "ppt/media/image1.png",
+            "ext": ".png",
+            "size_bytes": 33,
+            "used_in_slides": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "width": 1920,
+            "height": 1080,
+            "kind": "image"
+          },
+          {
+            "path": "ppt/media/media1.mp4",
+            "ext": ".mp4",
+            "size_bytes": 1677721,
+            "used_in_slides": [],
+            "kind": "av"
+          }
+        ],
+        "audio_video_files": [
+          {
+            "path": "ppt/media/media1.mp4",
+            "ext": ".mp4",
+            "size_bytes": 1677721,
+            "used_in_slides": [],
+            "kind": "av"
+          }
+        ],
+        "notes_count": 10,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": null,
+        "image_bytes": 33,
+        "audio_video_bytes": 1677721
+      },
+      "problems": [
+        {
+          "code": "size_over_limit",
+          "severity": "fixable",
+          "title": "文件体积超过上限",
+          "evidence": "实际 1.6 MB，上限 1 MB",
+          "action": "用 PowerPoint「图片格式 → 压缩图片」降采样，或把内嵌音视频改为外链",
+          "command": null
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第03讲_数据类型.pptx",
+      "path": ".tmp-ppt-fixtures\\第03讲_数据类型.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第03讲_数据类型.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 11772,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 9,
+        "slide_count_declared": 9,
+        "aspect_ratio": "16:9",
+        "slide_size_emu": {
+          "cx": 12192000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "华文行楷"
+        ],
+        "embedded_fonts": [],
+        "image_count": 0,
+        "images": [],
+        "media_files": [],
+        "audio_video_files": [],
+        "notes_count": 9,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": null,
+        "image_bytes": 0,
+        "audio_video_bytes": 0
+      },
+      "problems": [
+        {
+          "code": "font_not_allowed",
+          "severity": "blocker",
+          "title": "使用了白名单之外的字体（客户机器上会变形）",
+          "evidence": "共 1 种：华文行楷",
+          "action": "替换为白名单字体；如必须保留，则需在 PowerPoint 中嵌入字体后重新导出",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第04讲_循环结构.pptx",
+      "path": ".tmp-ppt-fixtures\\第04讲_循环结构.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第04讲_循环结构.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 14852,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 11,
+        "slide_count_declared": 11,
+        "aspect_ratio": "16:9",
+        "slide_size_emu": {
+          "cx": 12192000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "微软雅黑"
+        ],
+        "embedded_fonts": [],
+        "image_count": 1,
+        "images": [
+          {
+            "path": "ppt/media/image1.png",
+            "ext": ".png",
+            "size_bytes": 33,
+            "used_in_slides": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "width": 640,
+            "height": 360,
+            "kind": "image"
+          }
+        ],
+        "media_files": [
+          {
+            "path": "ppt/media/image1.png",
+            "ext": ".png",
+            "size_bytes": 33,
+            "used_in_slides": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "width": 640,
+            "height": 360,
+            "kind": "image"
+          }
+        ],
+        "audio_video_files": [],
+        "notes_count": 11,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": null,
+        "image_bytes": 33,
+        "audio_video_bytes": 0
+      },
+      "problems": [
+        {
+          "code": "low_res_image",
+          "severity": "blocker",
+          "title": "存在低分辨率图片（投屏会发虚）",
+          "evidence": "共 1 张，宽度低于 1280 px：image1.png（640×360，第 1、2、3、4、5、6 页）",
+          "action": "替换为宽度不低于 1280 px 的原图后重新导出",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第06讲_异常处理.pptx",
+      "path": ".tmp-ppt-fixtures\\第06讲_异常处理.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第06讲_异常处理.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 520,
+        "is_ooxml": false,
+        "is_legacy_ppt": true,
+        "slide_count": 0,
+        "slide_count_declared": 0,
+        "aspect_ratio": null,
+        "slide_size_emu": null,
+        "theme_fonts": {},
+        "fonts_used": [],
+        "embedded_fonts": [],
+        "image_count": 0,
+        "images": [],
+        "media_files": [],
+        "audio_video_files": [],
+        "notes_count": 0,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": "这是旧版二进制格式（OLE 复合文档），不是 PPTX；请先在 PowerPoint 中另存为 .pptx"
+      },
+      "problems": [
+        {
+          "code": "legacy_ppt",
+          "severity": "blocker",
+          "title": "文件无法解析",
+          "evidence": "这是旧版二进制格式（OLE 复合文档），不是 PPTX；请先在 PowerPoint 中另存为 .pptx",
+          "action": "确认文件是否为 PowerPoint 另存的 .pptx；损坏文件请重新导出",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第07讲_文件操作.pptx",
+      "path": ".tmp-ppt-fixtures\\第07讲_文件操作.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第07讲_文件操作.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 7920,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 9,
+        "slide_count_declared": 9,
+        "aspect_ratio": "16:9",
+        "slide_size_emu": {
+          "cx": 12192000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "微软雅黑"
+        ],
+        "embedded_fonts": [],
+        "image_count": 0,
+        "images": [],
+        "media_files": [],
+        "audio_video_files": [],
+        "notes_count": 0,
+        "slides_without_notes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "empty_slides": [
+          8,
+          9
+        ],
+        "parse_error": null,
+        "image_bytes": 0,
+        "audio_video_bytes": 0
+      },
+      "problems": [
+        {
+          "code": "empty_slide",
+          "severity": "warn",
+          "title": "存在疑似空白页",
+          "evidence": "第 8、9 页既没有文字也没有图片",
+          "action": "确认是否为有意留白；若不是，删除空白页",
+          "command": null
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "file": "第08讲_面向对象.pptx",
+      "path": ".tmp-ppt-fixtures\\第08讲_面向对象.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第08讲_面向对象.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 12940,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 10,
+        "slide_count_declared": 10,
+        "aspect_ratio": "4:3",
+        "slide_size_emu": {
+          "cx": 9144000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "微软雅黑"
+        ],
+        "embedded_fonts": [],
+        "image_count": 0,
+        "images": [],
+        "media_files": [],
+        "audio_video_files": [],
+        "notes_count": 10,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": null,
+        "image_bytes": 0,
+        "audio_video_bytes": 0
+      },
+      "problems": [
+        {
+          "code": "aspect_ratio_not_allowed",
+          "severity": "blocker",
+          "title": "版面比例不符合要求",
+          "evidence": "实际 4:3，要求：16:9",
+          "action": "在「设计 → 幻灯片大小」调整为要求比例，调整后需逐页复核排版",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第5讲_函数.pptx",
+      "path": ".tmp-ppt-fixtures\\第5讲_函数.pptx",
+      "meta": {
+        "file": ".tmp-ppt-fixtures\\第5讲_函数.pptx",
+        "probe_source": "builtin-ooxml",
+        "size_bytes": 10665,
+        "is_ooxml": true,
+        "is_legacy_ppt": false,
+        "slide_count": 8,
+        "slide_count_declared": 8,
+        "aspect_ratio": "16:9",
+        "slide_size_emu": {
+          "cx": 12192000,
+          "cy": 6858000
+        },
+        "theme_fonts": {
+          "major_latin": "等线 Light",
+          "major_ea": null,
+          "minor_latin": "等线",
+          "minor_ea": null
+        },
+        "fonts_used": [
+          "微软雅黑"
+        ],
+        "embedded_fonts": [],
+        "image_count": 0,
+        "images": [],
+        "media_files": [],
+        "audio_video_files": [],
+        "notes_count": 8,
+        "slides_without_notes": [],
+        "empty_slides": [],
+        "parse_error": null,
+        "image_bytes": 0,
+        "audio_video_bytes": 0
+      },
+      "problems": [
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件命名不符合规范",
+          "evidence": "文件名 第5讲_函数.pptx 不匹配正则 ^第\\d{2}讲_.+\\.pptx$",
+          "action": "按规范重命名文件后重新提交",
+          "command": "Rename-Item -LiteralPath '第5讲_函数.pptx' -NewName '<符合规范的新文件名>'"
+        }
+      ],
+      "status": "fix_needed"
+    }
+  ]
+}

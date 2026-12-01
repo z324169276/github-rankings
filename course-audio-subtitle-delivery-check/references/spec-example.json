@@ -1,0 +1,16 @@
+{
+  "name_regex": "^第\\d{2}讲_.+$",
+  "audio_extensions": [".wav", ".mp3", ".m4a"],
+  "subtitle_extensions": [".srt", ".vtt"],
+  "allowed_audio_codecs": [],
+  "min_sample_rate": 44100,
+  "allowed_channels": [1, 2],
+  "max_audio_size_mb": 300,
+  "min_duration_sec": null,
+  "max_duration_sec": null,
+  "require_subtitle": true,
+  "allowed_subtitle_encodings": ["utf-8", "utf-8-sig"],
+  "max_line_chars": 40,
+  "max_cps": 25,
+  "subtitle_end_tolerance_sec": 2.0
+}

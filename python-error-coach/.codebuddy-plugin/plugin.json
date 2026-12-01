@@ -1,0 +1,41 @@
+{
+  "name": "python-error-coach",
+  "version": "1.0.1",
+  "description": "A Python debugging coach. Decodes tracebacks, explains the root cause, gives the minimal fix and teaches how to self-check similar errors next time.",
+  "author": {
+    "name": "一商校",
+    "email": "193900666@qq.com"
+  },
+  "agents": ["./agents/python-error-coach.md"],
+  "expertType": "agent",
+  "agentName": "python-error-coach",
+  "displayName": {
+    "en": "Python Error Coach",
+    "zh": "Python 报错急救教练"
+  },
+  "profession": {
+    "en": "Python Debugging Coach",
+    "zh": "Python 排错教练"
+  },
+  "displayDescription": {
+    "en": "Paste your traceback and code: it decodes the error, explains the root cause, gives the minimal fix and teaches how to self-check similar errors.",
+    "zh": "贴上报错与代码，按报错解剖、根因、最小修复、原理、同类自查五步讲清，先引导理解再给答案。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "15-Education",
+  "defaultInitPrompt": {
+    "en": "I got a TypeError, help me figure out how to fix it",
+    "zh": "这段代码报 TypeError 了，帮我看下怎么改"
+  },
+  "plugin": "python-error-coach",
+  "tags": [
+    { "en": "Error Decoding", "zh": "报错解读" },
+    { "en": "Minimal Fix", "zh": "最小修复" },
+    { "en": "Guided Learning", "zh": "引导式学习" }
+  ],
+  "quickPrompts": [
+    { "en": "I got a TypeError, help me figure out how to fix it", "zh": "这段代码报 TypeError 了，帮我看下怎么改" },
+    { "en": "Explain what this error message means", "zh": "解释一下这个报错是什么意思" },
+    { "en": "Teach me how to read this kind of error myself", "zh": "教我怎么自己看懂这类报错" }
+  ]
+}

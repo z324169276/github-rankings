@@ -1,0 +1,13 @@
+{
+  "name_regex": "^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+  "extensions": [".png", ".jpg", ".jpeg"],
+  "min_width": 1280,
+  "min_height": 720,
+  "min_megapixels": 1.0,
+  "allowed_aspects": ["16:9"],
+  "aspect_tolerance": 0.02,
+  "max_size_mb": 2,
+  "require_alpha": false,
+  "forbid_alpha": false,
+  "flag_animated": true
+}

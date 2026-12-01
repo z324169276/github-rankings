@@ -1,0 +1,452 @@
+{
+  "folder": "E:\\GitHub榜单项目\\.tmp-img-fixtures",
+  "spec": {
+    "name_regex": "^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+    "extensions": [
+      ".png",
+      ".jpg",
+      ".jpeg"
+    ],
+    "min_width": 1280,
+    "min_height": 720,
+    "min_megapixels": 1.0,
+    "allowed_aspects": [
+      "16:9"
+    ],
+    "aspect_tolerance": 0.02,
+    "max_size_mb": 2,
+    "require_alpha": false,
+    "forbid_alpha": false,
+    "flag_animated": true
+  },
+  "generated_at": "2026-11-23 20:49:18",
+  "file_count": 11,
+  "verdict": "blocked",
+  "summary": {
+    "pass": 2,
+    "fix_needed": 5,
+    "blocked": 4
+  },
+  "items": [
+    {
+      "file": "第01讲_封面.png",
+      "path": ".tmp-img-fixtures\\第01讲_封面.png",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第01讲_封面.png",
+        "kind": "png",
+        "format": "png",
+        "size_bytes": 65,
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 2.07,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": 1,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [],
+      "status": "pass"
+    },
+    {
+      "file": "第02讲_配图.png",
+      "path": ".tmp-img-fixtures\\第02讲_配图.png",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第02讲_配图.png",
+        "kind": "png",
+        "format": "png",
+        "size_bytes": 1572929,
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 2.07,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": 1,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [],
+      "status": "pass"
+    },
+    {
+      "file": "第03讲_封面_低清.png",
+      "path": ".tmp-img-fixtures\\第03讲_封面_低清.png",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第03讲_封面_低清.png",
+        "kind": "png",
+        "format": "png",
+        "size_bytes": 65,
+        "width": 640,
+        "height": 360,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 0.23,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": 1,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "resolution_too_low",
+          "severity": "blocker",
+          "title": "像素尺寸低于下限（放大会糊）",
+          "evidence": "实际 640×360，要求不小于 1280 × 720",
+          "action": "请用原始大图重新导出，不要把小图放大——放大后仍然是糊的",
+          "command": null
+        },
+        {
+          "code": "megapixels_too_few",
+          "severity": "blocker",
+          "title": "总像素数低于下限（清晰度不足）",
+          "evidence": "实际 0.23 MP，要求不少于 1 MP",
+          "action": "请在原尺寸素材上重新导出；确认素材本身不是从低清图放大的",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第04讲_封面_竖版.png",
+      "path": ".tmp-img-fixtures\\第04讲_封面_竖版.png",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第04讲_封面_竖版.png",
+        "kind": "png",
+        "format": "png",
+        "size_bytes": 65,
+        "width": 1280,
+        "height": 2276,
+        "aspect_ratio": 0.5624,
+        "aspect_label": "9:16",
+        "megapixels": 2.91,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": 1,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "aspect_not_allowed",
+          "severity": "blocker",
+          "title": "宽高比不符合要求（会被拉伸或裁切）",
+          "evidence": "实际 9:16（1280×2276），要求：16:9（容差 ±2%）",
+          "action": "按要求的比例重新裁剪或重排后导出，不要直接把图拉伸",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第06讲_配图.gif",
+      "path": ".tmp-img-fixtures\\第06讲_配图.gif",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第06讲_配图.gif",
+        "kind": "gif",
+        "format": "gif",
+        "size_bytes": 60,
+        "width": 1600,
+        "height": 900,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 1.44,
+        "bit_depth": null,
+        "color_type": "索引色",
+        "has_alpha": true,
+        "alpha_source": "GIF 透明色索引",
+        "is_animated": true,
+        "frame_count": 2,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "extension_not_allowed",
+          "severity": "fixable",
+          "title": "图片格式不在允许列表",
+          "evidence": "实际 .gif，允许：.png、.jpg、.jpeg",
+          "action": "用同一张图另存为允许的格式后交付（带透明或含文字用 PNG，照片用 JPG）",
+          "command": null
+        },
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第06讲_配图.gif；规范：^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+          "action": "按规范重命名文件（只改文件名，不改图片本身）",
+          "command": "Rename-Item -LiteralPath '第06讲_配图.gif' -NewName '<符合规范的新文件名>'"
+        },
+        {
+          "code": "alpha_present",
+          "severity": "warn",
+          "title": "带透明通道",
+          "evidence": "该文件带透明通道（GIF 透明色索引），部分平台会自动铺白底",
+          "action": "如不需要透明，垫白底后另存可减小体积、避免平台显示不一致",
+          "command": null
+        },
+        {
+          "code": "animated_image",
+          "severity": "warn",
+          "title": "这是动图 / 多帧图片",
+          "evidence": "共 2 帧，静态封面场景一般用不上",
+          "action": "确认平台是否支持动图；多数封面位只收静态图，请另存为静态首帧",
+          "command": null
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第07讲_配图.bmp",
+      "path": ".tmp-img-fixtures\\第07讲_配图.bmp",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第07讲_配图.bmp",
+        "kind": "bmp",
+        "format": "bmp",
+        "size_bytes": 70,
+        "width": 1600,
+        "height": 900,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 1.44,
+        "bit_depth": 24,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": null,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "extension_not_allowed",
+          "severity": "fixable",
+          "title": "图片格式不在允许列表",
+          "evidence": "实际 .bmp，允许：.png、.jpg、.jpeg",
+          "action": "用同一张图另存为允许的格式后交付（带透明或含文字用 PNG，照片用 JPG）",
+          "command": null
+        },
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第07讲_配图.bmp；规范：^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+          "action": "按规范重命名文件（只改文件名，不改图片本身）",
+          "command": "Rename-Item -LiteralPath '第07讲_配图.bmp' -NewName '<符合规范的新文件名>'"
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第08讲_封面.webp",
+      "path": ".tmp-img-fixtures\\第08讲_封面.webp",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第08讲_封面.webp",
+        "kind": "webp",
+        "format": "webp",
+        "size_bytes": 51,
+        "width": 1600,
+        "height": 900,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 1.44,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": true,
+        "alpha_source": "无损块标记含 alpha 通道",
+        "is_animated": false,
+        "frame_count": null,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "extension_not_allowed",
+          "severity": "fixable",
+          "title": "图片格式不在允许列表",
+          "evidence": "实际 .webp，允许：.png、.jpg、.jpeg",
+          "action": "用同一张图另存为允许的格式后交付（带透明或含文字用 PNG，照片用 JPG）",
+          "command": null
+        },
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第08讲_封面.webp；规范：^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+          "action": "按规范重命名文件（只改文件名，不改图片本身）",
+          "command": "Rename-Item -LiteralPath '第08讲_封面.webp' -NewName '<符合规范的新文件名>'"
+        },
+        {
+          "code": "alpha_present",
+          "severity": "warn",
+          "title": "带透明通道",
+          "evidence": "该文件带透明通道（无损块标记含 alpha 通道），部分平台会自动铺白底",
+          "action": "如不需要透明，垫白底后另存可减小体积、避免平台显示不一致",
+          "command": null
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第09讲_封面_损坏.png",
+      "path": ".tmp-img-fixtures\\第09讲_封面_损坏.png",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第09讲_封面_损坏.png",
+        "kind": null,
+        "format": "png",
+        "size_bytes": 88,
+        "width": null,
+        "height": null,
+        "aspect_ratio": null,
+        "aspect_label": null,
+        "megapixels": null,
+        "bit_depth": null,
+        "color_type": null,
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": null,
+        "is_progressive": false,
+        "parse_error": "文件头不符合 PNG 格式，文件可能已损坏"
+      },
+      "problems": [
+        {
+          "code": "unreadable",
+          "severity": "blocker",
+          "title": "图片无法解析",
+          "evidence": "文件头不符合 PNG 格式，文件可能已损坏",
+          "action": "确认文件是否损坏；损坏或格式不支持时，请从源文件重新导出为 PNG/JPG",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第10讲_封面_超大.png",
+      "path": ".tmp-img-fixtures\\第10讲_封面_超大.png",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第10讲_封面_超大.png",
+        "kind": "png",
+        "format": "png",
+        "size_bytes": 65,
+        "width": 5000,
+        "height": 5000,
+        "aspect_ratio": 1.0,
+        "aspect_label": "1:1",
+        "megapixels": 25.0,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": 1,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "aspect_not_allowed",
+          "severity": "blocker",
+          "title": "宽高比不符合要求（会被拉伸或裁切）",
+          "evidence": "实际 1:1（5000×5000），要求：16:9（容差 ±2%）",
+          "action": "按要求的比例重新裁剪或重排后导出，不要直接把图拉伸",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第11讲_配图_网页.webp",
+      "path": ".tmp-img-fixtures\\第11讲_配图_网页.webp",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第11讲_配图_网页.webp",
+        "kind": "webp",
+        "format": "webp",
+        "size_bytes": 38,
+        "width": 1600,
+        "height": 900,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 1.44,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": null,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "extension_not_allowed",
+          "severity": "fixable",
+          "title": "图片格式不在允许列表",
+          "evidence": "实际 .webp，允许：.png、.jpg、.jpeg",
+          "action": "用同一张图另存为允许的格式后交付（带透明或含文字用 PNG，照片用 JPG）",
+          "command": null
+        },
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第11讲_配图_网页.webp；规范：^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+          "action": "按规范重命名文件（只改文件名，不改图片本身）",
+          "command": "Rename-Item -LiteralPath '第11讲_配图_网页.webp' -NewName '<符合规范的新文件名>'"
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第5讲_封面.jpg",
+      "path": ".tmp-img-fixtures\\第5讲_封面.jpg",
+      "meta": {
+        "file": ".tmp-img-fixtures\\第5讲_封面.jpg",
+        "kind": "jpeg",
+        "format": "jpg",
+        "size_bytes": 41,
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.7778,
+        "aspect_label": "16:9",
+        "megapixels": 2.07,
+        "bit_depth": 8,
+        "color_type": "真彩",
+        "has_alpha": false,
+        "alpha_source": null,
+        "is_animated": false,
+        "frame_count": null,
+        "is_progressive": false,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第5讲_封面.jpg；规范：^第\\d{2}讲_.+\\.(png|jpg|jpeg)$",
+          "action": "按规范重命名文件（只改文件名，不改图片本身）",
+          "command": "Rename-Item -LiteralPath '第5讲_封面.jpg' -NewName '<符合规范的新文件名>'"
+        }
+      ],
+      "status": "fix_needed"
+    }
+  ]
+}

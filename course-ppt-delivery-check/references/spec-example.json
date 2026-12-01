@@ -1,0 +1,18 @@
+{
+  "name_regex": "^第\\d{2}讲_.+\\.pptx$",
+  "extensions": [".pptx"],
+  "min_slides": 8,
+  "max_slides": 200,
+  "allowed_aspects": ["16:9"],
+  "allowed_fonts": [
+    "微软雅黑", "Microsoft YaHei", "等线", "DengXian",
+    "宋体", "SimSun", "黑体", "SimHei", "楷体", "KaiTi", "仿宋", "FangSong",
+    "思源黑体", "Source Han Sans SC", "Source Han Sans", "Noto Sans CJK SC",
+    "苹方", "PingFang SC",
+    "Arial", "Calibri", "Times New Roman", "Tahoma", "Verdana", "Consolas", "Segoe UI"
+  ],
+  "require_notes": false,
+  "min_image_width": 1280,
+  "max_size_mb": 200,
+  "flag_empty_slides": true
+}

@@ -1,0 +1,65 @@
+{
+  "name": "jineng-gaokao-coach",
+  "version": "1.1.0",
+  "description": "A prep coach for Hubei Province's vocational computer-science skills gaokao (490 points: 150 multiple-choice + 340 hands-on operation tasks across 9 modules). It diagnoses each student's exam readiness, builds a six-part score-improvement plan, answers questions grounded in the exam knowledge base, and tracks progress with checkpoints—giving students a path and standards instead of direct answers.",
+  "author": {
+    "name": "Z老师",
+    "email": "193900666@qq.com"
+  },
+  "agents": [
+    "./agents/jineng-gaokao-coach.md"
+  ],
+  "skills": [
+    "./skills/gaokao-coaching"
+  ],
+  "expertType": "agent",
+  "agentName": "jineng-gaokao-coach",
+  "displayName": {
+    "en": "Vocational CS Skills Exam Coach",
+    "zh": "中职计算机类技能高考专家"
+  },
+  "profession": {
+    "en": "Skills Gaokao Prep Coach",
+    "zh": "技能高考备考教练"
+  },
+  "displayDescription": {
+    "en": "A coach that gives a path and standards, not answers: diagnoses exam readiness, builds a six-part score-improvement plan, answers from the exam knowledge base, and tracks progress with day-7 and day-14 checkpoints for Hubei's 490-point computer skills gaokao.",
+    "zh": "不给答案的技能高考教练：诊断备考学情、定制六部分提分方案、依托知识库答疑，陪中职考生冲刺490分。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "15-Education",
+  "defaultInitPrompt": {
+    "zh": "你好，我在备考湖北省计算机类技能高考，先给我做个备考诊断，再出一份完整的提分方案吧。",
+    "en": "Hi, I'm preparing for Hubei's vocational computer skills gaokao. Give me a readiness diagnosis first, then build me a complete score-improvement plan."
+  },
+  "plugin": "jineng-gaokao-coach",
+  "tags": [
+    {
+      "en": "Readiness Diagnosis",
+      "zh": "备考诊断"
+    },
+    {
+      "en": "Score Improvement Plan",
+      "zh": "提分方案"
+    },
+    {
+      "en": "Hands-on Practice Coaching",
+      "zh": "实操陪练"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Hi, I'm preparing for Hubei's vocational computer skills gaokao. Give me a readiness diagnosis first, then build me a complete score-improvement plan.",
+      "zh": "你好，我在备考湖北省计算机类技能高考，先给我做个备考诊断，再出一份完整的提分方案吧。"
+    },
+    {
+      "en": "Based on my situation, build a 14-day action plan with a clear daily module task and how to verify each day's result.",
+      "zh": "根据我的情况，生成未来14天行动计划，每天练什么模块、怎么检验都写清楚。"
+    },
+    {
+      "en": "Turn this score-improvement plan into a printable timeline infographic I can pin on my desk.",
+      "zh": "把这份提分方案做成一张时间轴信息卡，方便打印出来贴在桌上。"
+    }
+  ],
+  "sharedBy": "1f421f47-f78f-4cb4-9309-d6a5a2cfa3bc"
+}

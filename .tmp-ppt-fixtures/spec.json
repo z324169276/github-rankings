@@ -1,0 +1,12 @@
+{
+  "name_regex": "^第\\d{2}讲_.+\\.pptx$",
+  "extensions": [".pptx"],
+  "min_slides": 5,
+  "max_slides": 30,
+  "allowed_aspects": ["16:9"],
+  "allowed_fonts": ["微软雅黑", "等线", "Arial"],
+  "require_notes": false,
+  "min_image_width": 1280,
+  "max_size_mb": 1,
+  "flag_empty_slides": true
+}

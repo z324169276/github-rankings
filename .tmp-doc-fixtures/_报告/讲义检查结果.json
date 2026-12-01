@@ -1,0 +1,405 @@
+{
+  "folder": "E:\\GitHub榜单项目\\.tmp-doc-fixtures",
+  "spec": {
+    "name_regex": "^第\\d{2}讲_.+\\.(docx|pdf)$",
+    "extensions": [
+      ".docx",
+      ".pdf"
+    ],
+    "min_pages": 2,
+    "max_pages": 30,
+    "allowed_fonts": [
+      "微软雅黑",
+      "宋体",
+      "SimSun",
+      "Arial"
+    ],
+    "max_size_mb": 1,
+    "require_fonts_embedded": true,
+    "min_words": 50,
+    "allowed_text_encodings": [
+      "utf-8",
+      "utf-8-sig"
+    ],
+    "flag_protected": true
+  },
+  "generated_at": "2026-11-23 20:40:45",
+  "file_count": 10,
+  "verdict": "blocked",
+  "summary": {
+    "pass": 3,
+    "fix_needed": 3,
+    "blocked": 4
+  },
+  "items": [
+    {
+      "file": "第01讲_课程介绍.docx",
+      "path": ".tmp-doc-fixtures\\第01讲_课程介绍.docx",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第01讲_课程介绍.docx",
+        "kind": "docx",
+        "format": "docx",
+        "size_bytes": 1758,
+        "page_count": 12,
+        "page_count_source": "docProps/app.xml",
+        "word_count": 800,
+        "char_count": 400,
+        "fonts_used": [
+          "宋体",
+          "微软雅黑"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": null,
+        "pdf_linearized": false,
+        "image_count": 1,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [],
+      "status": "pass"
+    },
+    {
+      "file": "第02讲_环境搭建.docx",
+      "path": ".tmp-doc-fixtures\\第02讲_环境搭建.docx",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第02讲_环境搭建.docx",
+        "kind": "docx",
+        "format": "docx",
+        "size_bytes": 1679978,
+        "page_count": 10,
+        "page_count_source": "docProps/app.xml",
+        "word_count": 900,
+        "char_count": 400,
+        "fonts_used": [
+          "宋体",
+          "微软雅黑"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": null,
+        "pdf_linearized": false,
+        "image_count": 1,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "size_over_limit",
+          "severity": "fixable",
+          "title": "文件体积超过上限",
+          "evidence": "实际 1.6 MB，上限 1 MB",
+          "action": "压缩内嵌图片，或把大图改为链接/单独附件",
+          "command": null
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第03讲_数据类型.docx",
+      "path": ".tmp-doc-fixtures\\第03讲_数据类型.docx",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第03讲_数据类型.docx",
+        "kind": "docx",
+        "format": "docx",
+        "size_bytes": 1626,
+        "page_count": 9,
+        "page_count_source": "docProps/app.xml",
+        "word_count": 700,
+        "char_count": 400,
+        "fonts_used": [
+          "华文行楷",
+          "宋体"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": null,
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "font_not_allowed",
+          "severity": "blocker",
+          "title": "使用了白名单之外的字体（他人电脑上可能变形）",
+          "evidence": "共 1 种：华文行楷",
+          "action": "替换为白名单字体；如必须保留，则需在文件里嵌入该字体后重新导出",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第06讲_异常处理.doc",
+      "path": ".tmp-doc-fixtures\\第06讲_异常处理.doc",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第06讲_异常处理.doc",
+        "kind": "ole",
+        "format": "doc",
+        "size_bytes": 544,
+        "page_count": null,
+        "page_count_source": null,
+        "word_count": null,
+        "char_count": null,
+        "fonts_used": [],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": null,
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": "这是旧版 Word 二进制格式（.doc），不是 .docx；请先另存为 .docx"
+      },
+      "problems": [
+        {
+          "code": "legacy_doc",
+          "severity": "blocker",
+          "title": "旧版二进制格式",
+          "evidence": "这是旧版 Word 二进制格式（.doc），不是 .docx；请先另存为 .docx",
+          "action": "用 Word 打开后另存为 .docx（或导出 PDF）再交付",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第07讲_文件操作.docx",
+      "path": ".tmp-doc-fixtures\\第07讲_文件操作.docx",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第07讲_文件操作.docx",
+        "kind": "docx",
+        "format": "docx",
+        "size_bytes": 1615,
+        "page_count": null,
+        "page_count_source": null,
+        "word_count": null,
+        "char_count": 40,
+        "fonts_used": [
+          "宋体",
+          "微软雅黑"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": true,
+        "pdf_version": null,
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "page_count_unknown",
+          "severity": "warn",
+          "title": "无法确定页数",
+          "evidence": "文件里没有记录页数信息，本次跳过页数核对",
+          "action": "如需按页数验收，请用 Word/WPS 打开另存一次，或导出为 PDF 再检查",
+          "command": null
+        },
+        {
+          "code": "words_too_few",
+          "severity": "warn",
+          "title": "正文内容偏少",
+          "evidence": "实际约 40 字，建议不少于 50 字",
+          "action": "确认是否漏交了内容；若本来就是短文档，可在验收要求里调低该阈值",
+          "command": null
+        },
+        {
+          "code": "document_protected",
+          "severity": "warn",
+          "title": "文档带有编辑保护",
+          "evidence": "检测到 documentProtection 设置，学员可能无法直接编辑",
+          "action": "如学员需要编辑，请去掉保护后另存一份",
+          "command": null
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "file": "第08讲_面向对象.pdf",
+      "path": ".tmp-doc-fixtures\\第08讲_面向对象.pdf",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第08讲_面向对象.pdf",
+        "kind": "pdf",
+        "format": "pdf",
+        "size_bytes": 661,
+        "page_count": 2,
+        "page_count_source": "pdf-page-objects",
+        "word_count": null,
+        "char_count": null,
+        "fonts_used": [
+          "SimSun"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 1,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": "1.4",
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [],
+      "status": "pass"
+    },
+    {
+      "file": "第09讲_网络编程.pdf",
+      "path": ".tmp-doc-fixtures\\第09讲_网络编程.pdf",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第09讲_网络编程.pdf",
+        "kind": "pdf",
+        "format": "pdf",
+        "size_bytes": 749,
+        "page_count": null,
+        "page_count_source": null,
+        "word_count": null,
+        "char_count": null,
+        "fonts_used": [],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": true,
+        "protected": false,
+        "pdf_version": "1.4",
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": "这是加密的 PDF，需要密码才能打开"
+      },
+      "problems": [
+        {
+          "code": "encrypted",
+          "severity": "blocker",
+          "title": "文档已加密（需要密码才能打开）",
+          "evidence": "这是加密的 PDF，需要密码才能打开",
+          "action": "去掉密码保护后另存一份再交付（加密文档无法核对页数、字体等内容）",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第10讲_数据库.pdf",
+      "path": ".tmp-doc-fixtures\\第10讲_数据库.pdf",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第10讲_数据库.pdf",
+        "kind": "pdf",
+        "format": "pdf",
+        "size_bytes": 614,
+        "page_count": 4,
+        "page_count_source": "pdf-page-objects",
+        "word_count": null,
+        "char_count": null,
+        "fonts_used": [
+          "SimSun"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": "1.4",
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "font_not_embedded",
+          "severity": "blocker",
+          "title": "PDF 未嵌入字体（在别人电脑上可能显示异常）",
+          "evidence": "共 1 种字体，未检测到任何嵌入字体：SimSun",
+          "action": "导出 PDF 时勾选「嵌入字体」，或改用 Word/WPS 重新导出",
+          "command": null
+        }
+      ],
+      "status": "blocked"
+    },
+    {
+      "file": "第11讲_项目实战.pdf",
+      "path": ".tmp-doc-fixtures\\第11讲_项目实战.pdf",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第11讲_项目实战.pdf",
+        "kind": "pdf",
+        "format": "pdf",
+        "size_bytes": 3510,
+        "page_count": 40,
+        "page_count_source": "pdf-page-objects",
+        "word_count": null,
+        "char_count": null,
+        "fonts_used": [
+          "SimSun"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 1,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": "1.4",
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "page_count_too_many",
+          "severity": "fixable",
+          "title": "页数超过上限",
+          "evidence": "实际 40 页，上限 30 页",
+          "action": "拆分或删减到上限之内",
+          "command": null
+        }
+      ],
+      "status": "fix_needed"
+    },
+    {
+      "file": "第5讲_函数.docx",
+      "path": ".tmp-doc-fixtures\\第5讲_函数.docx",
+      "meta": {
+        "file": ".tmp-doc-fixtures\\第5讲_函数.docx",
+        "kind": "docx",
+        "format": "docx",
+        "size_bytes": 1627,
+        "page_count": 8,
+        "page_count_source": "docProps/app.xml",
+        "word_count": 600,
+        "char_count": 400,
+        "fonts_used": [
+          "宋体",
+          "微软雅黑"
+        ],
+        "fonts_embedded": [],
+        "embedded_font_files": 0,
+        "encrypted": false,
+        "protected": false,
+        "pdf_version": null,
+        "pdf_linearized": false,
+        "image_count": 0,
+        "encoding": null,
+        "parse_error": null
+      },
+      "problems": [
+        {
+          "code": "name_mismatch",
+          "severity": "fixable",
+          "title": "文件名不符合交付命名规范",
+          "evidence": "实际：第5讲_函数.docx；规范：^第\\d{2}讲_.+\\.(docx|pdf)$",
+          "action": "按规范重命名文件（只改文件名，不重新编码）",
+          "command": "Rename-Item -LiteralPath '第5讲_函数.docx' -NewName '<符合规范的新文件名>'"
+        }
+      ],
+      "status": "fix_needed"
+    }
+  ]
+}

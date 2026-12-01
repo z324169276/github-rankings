@@ -1,0 +1,23 @@
+{
+  "name": "GitHub 趋势榜",
+  "name_zh": "GitHub 趋势榜",
+  "name_en": "GitHub Trending",
+  "description": "Query GitHub trending repositories, search projects, read repository details and compare repos.",
+  "description_zh": "查询 GitHub 热门仓库、搜索项目、查看仓库详情与横向对比，用于找项目和技术选型。",
+  "description_en": "Query GitHub trending repositories, search projects, read repository details and compare repos for tech selection.",
+  "source": "github-trending",
+  "type": "mcp",
+  "auth_mode": "token",
+  "version": "1.0.0",
+  "minWorkbuddyVersion": "5.0.0",
+  "examples_zh": [
+    "看看最近一周 GitHub 上有什么新的 Python 项目火起来了",
+    "搜一下和 MCP 相关的开源项目，Star 超过 1000 的",
+    "帮我对比 react 和 vue 这两个仓库现在各自什么情况"
+  ],
+  "examples_en": [
+    "What new Python projects are trending on GitHub this week?",
+    "Search open-source MCP projects with more than 1000 stars",
+    "Compare the react and vue repositories for me"
+  ]
+}
