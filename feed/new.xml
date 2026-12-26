@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GitHub 榜单 · 新星榜</title>
+    <link>https://z324169276.github.io/github-rankings/</link>
+    <description>每日更新的 GitHub 开源趋势榜单</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 26 Dec 2026 07:18:57 GMT</lastBuildDate>
+    <atom:link href="https://z324169276.github.io/github-rankings/feed/new.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>storytold/photocraft</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=storytold%2Fphotocraft</link>
+      <guid isPermaLink="false">new:storytold/photocraft</guid>
+      <description>PhotoCraft: An open-source photo editor written from scratch in pure Rust · Rust · 86022★ / 14865 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=ccch1mneyyy%2Fdsh-Go</link>
+      <guid isPermaLink="false">new:ccch1mneyyy/dsh-Go</guid>
+      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · 78427★ / 3266 forks</description>
+      <category>Dart</category>
+    </item>
+    <item>
+      <title>Gathin23/cleanyourtv</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Gathin23%2Fcleanyourtv</link>
+      <guid isPermaLink="false">new:Gathin23/cleanyourtv</guid>
+      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. · Python · 66709★ / 8908 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>storytold/craft-anything</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=storytold%2Fcraft-anything</link>
+      <guid isPermaLink="false">new:storytold/craft-anything</guid>
+      <description>Craft Anything: understand how any software works, and craft your own. · Rust · 55981★ / 10940 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>BaaRai/ARTEX</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=BaaRai%2FARTEX</link>
+      <guid isPermaLink="false">new:BaaRai/ARTEX</guid>
+      <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. · Go · 53068★ / 19089 forks</description>
+      <category>Go</category>
+    </item>
+    <item>
+      <title>walidboulanouar/freefall</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=walidboulanouar%2Ffreefall</link>
+      <guid isPermaLink="false">new:walidboulanouar/freefall</guid>
+      <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · 43864★ / 7285 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>KnifeLemon/Filee</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=KnifeLemon%2FFilee</link>
+      <guid isPermaLink="false">new:KnifeLemon/Filee</guid>
+      <description>Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.. · C# · 39540★ / 2239 forks</description>
+      <category>C#</category>
+    </item>
+    <item>
+      <title>wrong-nebula/sculta</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=wrong-nebula%2Fsculta</link>
+      <guid isPermaLink="false">new:wrong-nebula/sculta</guid>
+      <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · 38765★ / 2992 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>Ray-lea/Argus</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Ray-lea%2FArgus</link>
+      <guid isPermaLink="false">new:Ray-lea/Argus</guid>
+      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. · Rust · 37720★ / 1230 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>heydamir/unslop</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=heydamir%2Funslop</link>
+      <guid isPermaLink="false">new:heydamir/unslop</guid>
+      <description>A Claude skill that turns vibecoded, AI-looking UI into a designed interface · JavaScript · 33896★ / 2274 forks</description>
+      <category>JavaScript</category>
+    </item>
+    <item>
+      <title>google-research/harness2</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=google-research%2Fharness2</link>
+      <guid isPermaLink="false">new:google-research/harness2</guid>
+      <description>暂无简介 · Python · 33391★ / 3278 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>anthropics/rattle</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=anthropics%2Frattle</link>
+      <guid isPermaLink="false">new:anthropics/rattle</guid>
+      <description>暂无简介 · Rust · 33326★ / 2822 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>wheresryan22/anatomy</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=wheresryan22%2Fanatomy</link>
+      <guid isPermaLink="false">new:wheresryan22/anatomy</guid>
+      <description>An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. · JavaScript · 33145★ / 2839 forks</description>
+      <category>JavaScript</category>
+    </item>
+    <item>
+      <title>deepseek-ai/DeepInfer</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=deepseek-ai%2FDeepInfer</link>
+      <guid isPermaLink="false">new:deepseek-ai/DeepInfer</guid>
+      <description>DeepInfer: High-performance, large-scale inference framework for DeepSeek models · Python · 28240★ / 3560 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>Koimsurai/Arke</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Koimsurai%2FArke</link>
+      <guid isPermaLink="false">new:Koimsurai/Arke</guid>
+      <description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. · Rust · 27301★ / 1089 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>anefzaoui/misterdownloadmanager</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=anefzaoui%2Fmisterdownloadmanager</link>
+      <guid isPermaLink="false">new:anefzaoui/misterdownloadmanager</guid>
+      <description>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux · Rust · 27246★ / 2233 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>deepseek-ai/dsh-superagent-prototype</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=deepseek-ai%2Fdsh-superagent-prototype</link>
+      <guid isPermaLink="false">new:deepseek-ai/dsh-superagent-prototype</guid>
+      <description>Towards a More Autonomous Agent System · TypeScript · 25779★ / 3291 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>twobirdsfly/Hentai-Park</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=twobirdsfly%2FHentai-Park</link>
+      <guid isPermaLink="false">new:twobirdsfly/Hentai-Park</guid>
+      <description>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls · TypeScript · 25336★ / 2443 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>the-shop/mitnc</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=the-shop%2Fmitnc</link>
+      <guid isPermaLink="false">new:the-shop/mitnc</guid>
+      <description>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · 未知语言 · 24854★ / 701 forks</description>
+      <category>Other</category>
+    </item>
+    <item>
+      <title>Zagitta/gpu-unlock</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Zagitta%2Fgpu-unlock</link>
+      <guid isPermaLink="false">new:Zagitta/gpu-unlock</guid>
+      <description>Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput · C · 24817★ / 2556 forks</description>
+      <category>C</category>
+    </item>
+    <item>
+      <title>storytold/pdfcraft</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=storytold%2Fpdfcraft</link>
+      <guid isPermaLink="false">new:storytold/pdfcraft</guid>
+      <description>PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust · Rust · 24486★ / 8211 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>tangency-labs/solidcraft</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=tangency-labs%2Fsolidcraft</link>
+      <guid isPermaLink="false">new:tangency-labs/solidcraft</guid>
+      <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · 23003★ / 3380 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>gelenmedya/rustyfiles</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=gelenmedya%2Frustyfiles</link>
+      <guid isPermaLink="false">new:gelenmedya/rustyfiles</guid>
+      <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. · Rust · 22305★ / 1331 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>openai/math</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=openai%2Fmath</link>
+      <guid isPermaLink="false">new:openai/math</guid>
+      <description>暂无简介 · Lean · 22054★ / 2334 forks</description>
+      <category>Lean</category>
+    </item>
+    <item>
+      <title>kingcharleslzy-ai/dsh-purge</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=kingcharleslzy-ai%2Fdsh-purge</link>
+      <guid isPermaLink="false">new:kingcharleslzy-ai/dsh-purge</guid>
+      <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 · JavaScript · 22034★ / 6403 forks</description>
+      <category>JavaScript</category>
+    </item>
+    <item>
+      <title>JuneYaooo/rea-video</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=JuneYaooo%2Frea-video</link>
+      <guid isPermaLink="false">new:JuneYaooo/rea-video</guid>
+      <description>Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 · Python · 21917★ / 3063 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>janestreet/agent_skills</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=janestreet%2Fagent_skills</link>
+      <guid isPermaLink="false">new:janestreet/agent_skills</guid>
+      <description>Agent skills · 未知语言 · 21705★ / 1518 forks</description>
+      <category>Other</category>
+    </item>
+    <item>
+      <title>tiann/iDroid</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=tiann%2FiDroid</link>
+      <guid isPermaLink="false">new:tiann/iDroid</guid>
+      <description>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation. · C++ · 21221★ / 2372 forks</description>
+      <category>C++</category>
+    </item>
+    <item>
+      <title>storytold/filmcraft</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=storytold%2Ffilmcraft</link>
+      <guid isPermaLink="false">new:storytold/filmcraft</guid>
+      <description>FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust · Rust · 20331★ / 7974 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>ersinkoc/phonebox</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=ersinkoc%2Fphonebox</link>
+      <guid isPermaLink="false">new:ersinkoc/phonebox</guid>
+      <description>Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud. · JavaScript · 19840★ / 1900 forks</description>
+      <category>JavaScript</category>
+    </item>
+  </channel>
+</rss>
