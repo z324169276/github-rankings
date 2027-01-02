@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GitHub 榜单 · 热门榜</title>
+    <link>https://z324169276.github.io/github-rankings/</link>
+    <description>每日更新的 GitHub 开源趋势榜单</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 02 Jan 2027 07:46:30 GMT</lastBuildDate>
+    <atom:link href="https://z324169276.github.io/github-rankings/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>+24313★ anomalyco/blood</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=anomalyco%2Fblood</link>
+      <guid isPermaLink="false">trending:anomalyco/blood</guid>
+      <description>A stupidly fast language for building anything. · C · 36526★ / 1927 forks</description>
+      <category>C</category>
+    </item>
+    <item>
+      <title>+16484★ stablyai/orca</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=stablyai%2Forca</link>
+      <guid isPermaLink="false">trending:stablyai/orca</guid>
+      <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. · TypeScript · 230450★ / 15103 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>+10793★ ccch1mneyyy/dsh-Go</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=ccch1mneyyy%2Fdsh-Go</link>
+      <guid isPermaLink="false">trending:ccch1mneyyy/dsh-Go</guid>
+      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · 89220★ / 3648 forks</description>
+      <category>Dart</category>
+    </item>
+    <item>
+      <title>+10121★ Ray-lea/Argus</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Ray-lea%2FArgus</link>
+      <guid isPermaLink="false">trending:Ray-lea/Argus</guid>
+      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. · Rust · 47841★ / 1524 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+9028★ BaaRai/ARTEX</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=BaaRai%2FARTEX</link>
+      <guid isPermaLink="false">trending:BaaRai/ARTEX</guid>
+      <description>Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. · Go · 62096★ / 22446 forks</description>
+      <category>Go</category>
+    </item>
+    <item>
+      <title>+8935★ fursonek/smooth</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=fursonek%2Fsmooth</link>
+      <guid isPermaLink="false">trending:fursonek/smooth</guid>
+      <description>A bar, home panel, Start and window switcher for Windows 11, written in Rust · Rust · 15820★ / 1713 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+8829★ morluto/rea</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=morluto%2Frea</link>
+      <guid isPermaLink="false">trending:morluto/rea</guid>
+      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · TypeScript · 519874★ / 122599 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>+8641★ Panniantong/Agent-Reach</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Panniantong%2FAgent-Reach</link>
+      <guid isPermaLink="false">trending:Panniantong/Agent-Reach</guid>
+      <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. · Python · 132357★ / 11884 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>+8270★ HeyPuter/everything</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=HeyPuter%2Feverything</link>
+      <guid isPermaLink="false">trending:HeyPuter/everything</guid>
+      <description>We&apos;re rebuilding and open-sourcing the world’s software from scratch. · JavaScript · 19698★ / 1870 forks</description>
+      <category>JavaScript</category>
+    </item>
+    <item>
+      <title>+8223★ pingdotgg/t3code</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=pingdotgg%2Ft3code</link>
+      <guid isPermaLink="false">trending:pingdotgg/t3code</guid>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone · TypeScript · 120801★ / 19568 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>+7600★ mattpocock/skills</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=mattpocock%2Fskills</link>
+      <guid isPermaLink="false">trending:mattpocock/skills</guid>
+      <description>Skills for Real Engineers. Straight from my .agents directory. · Shell · 365257★ / 30877 forks</description>
+      <category>Shell</category>
+    </item>
+    <item>
+      <title>+7487★ Koimsurai/Arke</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=Koimsurai%2FArke</link>
+      <guid isPermaLink="false">trending:Koimsurai/Arke</guid>
+      <description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. · Rust · 34788★ / 1335 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+7332★ HuhDept/WinRust</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=HuhDept%2FWinRust</link>
+      <guid isPermaLink="false">trending:HuhDept/WinRust</guid>
+      <description>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. · Rust · 22537★ / 1413 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+6888★ gelenmedya/rustyfiles</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=gelenmedya%2Frustyfiles</link>
+      <guid isPermaLink="false">trending:gelenmedya/rustyfiles</guid>
+      <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. · Rust · 29193★ / 1809 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+6088★ nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=nextlevelbuilder%2Fui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">trending:nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · Python · 178150★ / 18386 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>+5370★ opendatalab/MinerU</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=opendatalab%2FMinerU</link>
+      <guid isPermaLink="false">trending:opendatalab/MinerU</guid>
+      <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · Python · 91104★ / 7314 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>+5100★ wrong-nebula/sculta</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=wrong-nebula%2Fsculta</link>
+      <guid isPermaLink="false">trending:wrong-nebula/sculta</guid>
+      <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · 43865★ / 3396 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+5029★ walidboulanouar/freefall</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=walidboulanouar%2Ffreefall</link>
+      <guid isPermaLink="false">trending:walidboulanouar/freefall</guid>
+      <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · 48893★ / 7929 forks</description>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>+4569★ firecrawl/firecrawl</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=firecrawl%2Ffirecrawl</link>
+      <guid isPermaLink="false">trending:firecrawl/firecrawl</guid>
+      <description>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. · TypeScript · 228649★ / 11935 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>+4552★ tiann/iDroid</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=tiann%2FiDroid</link>
+      <guid isPermaLink="false">trending:tiann/iDroid</guid>
+      <description>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation. · C++ · 25773★ / 2775 forks</description>
+      <category>C++</category>
+    </item>
+    <item>
+      <title>+4405★ heygen-com/hyperframes</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=heygen-com%2Fhyperframes</link>
+      <guid isPermaLink="false">trending:heygen-com/hyperframes</guid>
+      <description>Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. · TypeScript · 118407★ / 11667 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>+4387★ anomalyco/bloodshot</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=anomalyco%2Fbloodshot</link>
+      <guid isPermaLink="false">trending:anomalyco/bloodshot</guid>
+      <description>A code-first film studio written in Blood · C · 9306★ / 615 forks</description>
+      <category>C</category>
+    </item>
+    <item>
+      <title>+4380★ LewisOrton/tailremote</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=LewisOrton%2Ftailremote</link>
+      <guid isPermaLink="false">trending:LewisOrton/tailremote</guid>
+      <description>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. · C · 21266★ / 1743 forks</description>
+      <category>C</category>
+    </item>
+    <item>
+      <title>+4235★ DietrichGebert/ponytail</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=DietrichGebert%2Fponytail</link>
+      <guid isPermaLink="false">trending:DietrichGebert/ponytail</guid>
+      <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · JavaScript · 224059★ / 13412 forks</description>
+      <category>JavaScript</category>
+    </item>
+    <item>
+      <title>+4230★ pbakaus/impeccable</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=pbakaus%2Fimpeccable</link>
+      <guid isPermaLink="false">trending:pbakaus/impeccable</guid>
+      <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. · Rust · 135228★ / 8304 forks</description>
+      <category>Rust</category>
+    </item>
+    <item>
+      <title>+4178★ sindresorhus/awesome</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=sindresorhus%2Fawesome</link>
+      <guid isPermaLink="false">trending:sindresorhus/awesome</guid>
+      <description>😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] · 未知语言 · 562809★ / 39500 forks</description>
+      <category>Other</category>
+    </item>
+    <item>
+      <title>+4161★ affaan-m/ECC</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=affaan-m%2FECC</link>
+      <guid isPermaLink="false">trending:affaan-m/ECC</guid>
+      <description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · JavaScript · 333294★ / 48493 forks</description>
+      <category>JavaScript</category>
+    </item>
+    <item>
+      <title>+4042★ VoltAgent/awesome-design-md</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=VoltAgent%2Fawesome-design-md</link>
+      <guid isPermaLink="false">trending:VoltAgent/awesome-design-md</guid>
+      <description>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. · 未知语言 · 150492★ / 15883 forks</description>
+      <category>Other</category>
+    </item>
+    <item>
+      <title>+3857★ shinyobjectz/raea</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=shinyobjectz%2Fraea</link>
+      <guid isPermaLink="false">trending:shinyobjectz/raea</guid>
+      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. · TypeScript · 10418★ / 737 forks</description>
+      <category>TypeScript</category>
+    </item>
+    <item>
+      <title>+3712★ debpalash/VoiceStudio</title>
+      <link>https://z324169276.github.io/github-rankings/?repo=debpalash%2FVoiceStudio</link>
+      <guid isPermaLink="false">trending:debpalash/VoiceStudio</guid>
+      <description>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. · Python · 139471★ / 15647 forks</description>
+      <category>Python</category>
+    </item>
+  </channel>
+</rss>
